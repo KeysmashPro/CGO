@@ -1,8 +1,8 @@
-#include <stdio.h>
 #include <stdlib.h>
-#include <string.h>
 #include <unistd.h>
+#include <string.h>
 #include <stdint.h>
+#include <stdio.h>
 
 typedef uint64_t u64;
 typedef uint32_t u32;
@@ -46,6 +46,7 @@ static void *xrealloc(void *p, size_t size) {
     }
     return ptr;
 }
+
 
 /* -----------------------------Vector----------------------------- */
 

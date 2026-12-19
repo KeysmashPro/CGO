@@ -1,6 +1,7 @@
 #include "cgo.c"
 
-i32 main(void) {
+i32 main() {
+
     u8 size = 9;
     u64 *table = go_gen_table(255);
     go_state state;
@@ -28,9 +29,15 @@ i32 main(void) {
         fflush(stdout);
         printf("\r\033[15C");
         scanf("%c", &x);
-        if (x == 'q' || x == 'Q') {
+        if (x == '0') {
+            go_compute_score(&state);
+            go_result r = state.res;
             go_free(&state);
             printf("\n");
+            printf("        ● White area: %d\n", r.area_w);
+            printf("        ● White capt: %d\n", r.captured_w);
+            printf("        ◯ Black area: %d\n", r.area_b);
+            printf("        ◯ Black capt: %d\n", r.captured_b);
             return 0;
         }
         scanf("%hhu", &y);
