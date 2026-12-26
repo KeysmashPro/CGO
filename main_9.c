@@ -1,11 +1,11 @@
-#include "cgo.c"
+#include "keylib.h"
+#include "cgo.h"
 
 i32 main() {
 
     u8 size = 9;
-    u64 *table = go_gen_table(255);
     go_state state;
-    go_init(&state, size, table);
+    go_init(&state, size);
 
     printf("\033[2J\033[H\n");
     for (i32 i = size - 1; i >= 0; --i) {
