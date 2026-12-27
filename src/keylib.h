@@ -1,3 +1,4 @@
+/* kelib - (c) 2026 KeysmashPro. All rights reserved. */
 
 #ifndef KEYLIB_H
 #define KEYLIB_H

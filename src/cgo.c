@@ -3,7 +3,6 @@
 #include "keylib.h"
 #include "cgo.h"
 
-/* -------------------- functions ---------------------- */
 
 static inline u64 splitmix64(u32 key) {
     u64 z = key + 0x9E3779B97F4A7C15ULL;
@@ -151,12 +150,10 @@ void go_compute_score(go_state *go) {
                     queue[right++] = c;
                     visit[c] = 1;
                 } else {
-                    if (!color) color = field[c];
-                    if (color && field[c] != color) color = EMPTY;
+                    color |= field[c];
                 }
             }
         }
-        if (color == EMPTY) right = 0;
         if (color == BLACK) res->area_b += right;
         if (color == WHITE) res->area_w += right;
     }
