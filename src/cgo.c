@@ -1,4 +1,4 @@
-/* Simple go engine - (c) 2026 KeysmashPro. All rights reserved. */
+/* cgo.c - (c) 2026 KeysmashPro. All rights reserved. */
 
 #include "keylib.h"
 #include "cgo.h"

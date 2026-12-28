@@ -1,4 +1,4 @@
-/* Simple go engine - (c) 2026 KeysmashPro. All rights reserved. */
+/* cgo.h - (c) 2026 KeysmashPro. All rights reserved. */
 
 #ifndef CGO_ENGINE_H
 #define CGO_ENGINE_H
